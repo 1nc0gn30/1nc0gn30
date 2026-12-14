@@ -28,8 +28,8 @@
 | :--- | :--- | :--- | :--- |
 | **1nc0gn30 Sovereign Hub** | **[1nc0gn30.si](https://1nc0gn30.si)** | [`1nc0gn30/1nc0gn30.si`](https://github.com/1nc0gn30/1nc0gn30.si) | **360° Orbital Turntable Vortex** (5 real-time 3D geometry modes: Merkaba Star, Quantum Torus Knot, Hyper-Icosahedron, Cyber DNA Helix, Quantum Gyroscope) + interactive **87-tool directory** |
 | **GitHub × 1nc0gn30 Collab** | **[1nc0gn30.github.io](https://1nc0gn30.github.io)** | [`1nc0gn30/1nc0gn30.github.io`](https://github.com/1nc0gn30/1nc0gn30.github.io) | **GitHub Dark (`#0D1117`) × Sovereign Gold (`#D4AF37`) & Emerald (`#39D353`)** with 3D WebGL + `U+2800` Braille / Bayer 8×8 Dither core & 52-week contribution matrix |
-| **Zoth Studio v2** | **[zoth.nullai.tech](https://zoth.nullai.tech)** | [`NullAITech/zoth-studio-v2`](https://github.com/NullAITech/zoth-studio-v2) | **87 Open-Access Tools** (`43` in-browser/WebGPU + `44` CLI/daemon/hybrid, `85` unique repos, `45` workstations, `178` routes), **Adytum 22 Tarot (`/adytum`)**, **3D Star System (`/world`)**, **Second Brain (`/memory`)**, & **[Zoth AutoBot v3.3.0](https://zoth.nullai.tech/tools/zoth-autobot)** |
-| **ZothOS v3.4.0** | **[zothos.nullai.tech](https://zothos.nullai.tech)** | [`NullAITech/zoth-os`](https://github.com/NullAITech/zoth-os) | **Debian 13 + KDE Plasma 6.3 Wayland Live ISO**, **`444` chroot CLI binaries**, **`146` automated tests**, `zoth-vps v2.6`, `zoth-sandbox`, and `zothnet-tor-mode` |
+| **Zoth Studio v2** | **[zoth.nullai.tech](https://zoth.nullai.tech)** | [`NullAITech/zoth-studio-v2`](https://github.com/NullAITech/zoth-studio-v2) | **87 Open-Access Tools** (`43` in-browser/WebGPU + `44` CLI/daemon/hybrid, `85` unique repos, `45` workstations, `178` routes), **Adytum 22 Tarot (`/adytum`)**, **3D Star System (`/world`)**, **Second Brain (`/memory`)**, & **[Zoth AutoBot v4.2.0](https://zoth.nullai.tech/tools/zoth-autobot)** |
+| **ZothOS v3.4.0** | **[zothos.nullai.tech](https://zothos.nullai.tech)** | [`NullAITech/zoth-os`](https://github.com/NullAITech/zoth-os) | **Debian 13 + KDE Plasma 6.3 Wayland Live ISO**, **`446` chroot CLI binaries**, **`146` automated tests**, `zoth-vps v2.6`, `zoth-sandbox`, and `zothnet-tor-mode` |
 | **ZothOS-Lite v1.3.0** | **[zothos-lite.nullai.tech](https://zothos-lite.nullai.tech)** | [`NullAITech/zothos-lite`](https://github.com/NullAITech/zothos-lite) | **Tails-style amnesic monotone OS** with volatile RAM `.zoth` identity rotation, 3/5-hop Sphinx + chaff routing, and **56 curated models across 8 providers** |
 | **ZothNet v1.3.0** | **[zothnet.nullai.tech](https://zothnet.nullai.tech)** | [`1nc0gn30/zothnet`](https://github.com/1nc0gn30/zothnet) | **3/5-hop Sphinx multi-circuit mixnet** with pinned entry guard, stream isolation, pluggable transports, loopback SOCKS5 proxy, and **15 MCP tools** |
 | **Zoth Civilization v3.0.0** | **[zoth-civilization.netlify.app](https://zoth-civilization.netlify.app)** | [`1nc0gn30/zoth-civilization`](https://github.com/1nc0gn30/zoth-civilization) | **23 Pantheon Agents**, **22-Key Sanctuary**, **13 civic & Pantheon APIs**, and **Hermes × DeepSeek Flash BYOK** |
@@ -50,11 +50,11 @@ flowchart TD
     A --> C["nullai.tech (NullAI Platform & Ghost Byte Lab)"]
     B --> D["zoth.nullai.tech (Zoth Studio v2 — 87 Tools · 45 Workstations · 178 Routes)"]
     C --> D
-    C --> E["zothos.nullai.tech (ZothOS v3.4.0 ISO — 444 CLIs · 146 Tests)"]
+    C --> E["zothos.nullai.tech (ZothOS v3.4.0 ISO — 446 CLIs · 146 Tests)"]
     E --> E2["zothos-lite.nullai.tech (ZothOS-Lite v1.3.0 — Amnesic RAM OS)"]
     E --> N["zothnet.nullai.tech (ZothNet v1.3.0 — 3/5-Hop Sphinx Mixnet · 15 MCPs)"]
     D --> F["/world & Zoth Civilization v3.0.0 (23 Pantheon Agents · 22-Key Sanctuary)"]
-    D --> G["/adytum (22 Major Arcana 3D Tarot) & Zoth AutoBot v3.3.0"]
+    D --> G["/adytum (22 Major Arcana 3D Tarot) & Zoth AutoBot v4.2.0"]
     D --> H["/memory (Obsidian Second Brain & STDP Cortex :8094)"]
     E --> V["Zoth Spatial Desk v3.0.0 (60fps WebCodecs · 25-Joint WebXR · 16 Quest 3S Apps)"]
     E --> S["24/7 VPS Autonomous Fleet & Studio Stream"]
