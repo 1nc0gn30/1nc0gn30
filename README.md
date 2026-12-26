@@ -16,6 +16,7 @@
 [![Zoth Studio v2](https://img.shields.io/badge/zoth.tech-88_FREE_TOOLS_%26_3D_WORLDS-38BDF8?style=for-the-badge)](https://zoth.tech)
 [![ZothOS v3.4.0](https://img.shields.io/badge/zoth.tech%2Fos-DEBIAN_13_ISO_v3.4.0_%2B_LITE_v1.3.0-10B981?style=for-the-badge&logo=linux&logoColor=black)](https://zoth.tech/os)
 [![ZothNet v1.3.0](https://img.shields.io/badge/zoth.tech%2Fnet-SPHINX_MIXNET_v1.3.0-F59E0B?style=for-the-badge&logoColor=black)](https://zoth.tech/net)
+[![Neal Frazier Tech](https://img.shields.io/badge/nealfrazier.tech-WEB_ENGINEERING_%26_AUTOPILOT_100-22D3EE?style=for-the-badge&logoColor=black)](https://www.nealfrazier.tech)
 [![30 Days of Linux](https://img.shields.io/badge/30_DAYS_OF_LINUX-TUI_%2B_GUI_DOJO-C084FC?style=for-the-badge)](https://30-days-of-linux.netlify.app)
 
 </div>
@@ -35,6 +36,7 @@
 | **Zoth Civilization v3.0.0** | **[zoth-civilization.netlify.app](https://zoth-civilization.netlify.app)** | [`1nc0gn30/zoth-civilization`](https://github.com/1nc0gn30/zoth-civilization) | **23 Pantheon Agents**, **22-Key Sanctuary**, **13 civic & Pantheon APIs**, and **Hermes × DeepSeek Flash BYOK** |
 | **Zoth Spatial Desk v3.0.0** | Quest 3/3S APK + WebXR | [`NullAITech/zoth-vr-desk`](https://github.com/NullAITech/zoth-vr-desk) | **60fps 1080p VA-API/NVENC WebCodecs** streaming, **25-joint WebXR hands**, native Quest 3/3S APK, and **16 Quest 3S VR apps** |
 | **VPS Fleet & Studio Stream** | 24/7 Autonomous Fleet | [`NullAITech/zoth-vps-studio-stream`](https://github.com/NullAITech/zoth-vps-studio-stream) | **24/7 Sovereign VPS Autonomous Fleet** & live Studio Stream orchestration |
+| **Neal Frazier Tech** | **[nealfrazier.tech](https://www.nealfrazier.tech)** | [`1nc0gn30/nealfrazier-tech`](https://github.com/1nc0gn30/nealfrazier-tech) | **Custom web engineering, AI agents & 100 Websites in 30 Days AI Autopilot hub** (47 prerendered routes, `/llms.txt`, AEO/SEO audit tools) |
 | **NullAI Research Lab** | **[nullai.tech](https://nullai.tech)** | [`1nc0gn30/nullai2026`](https://github.com/1nc0gn30/nullai2026) | **Ghost Byte 3D Engine**, AI Fleet Command Deck, FieldKit, and AEO/LLM discovery manifests (`/manifest.json`, `/llms.txt`) |
 | **30 Days of Linux Dojo** | **[30-days-of-linux.netlify.app](https://30-days-of-linux.netlify.app)** | [`1nc0gn30/30-days-of-Linux-Fundamentals`](https://github.com/1nc0gn30/30-days-of-Linux-Fundamentals) | **90 Digestible Student Meals** (`Breakfast`, `Lunch`, `Dinner`), native **C Terminal TUI (`./control-panel`)** + **Astro 5 Interactive Web GUI** (`chmod`, FHS `/`, POSIX pipes `\|`) |
 | **Neuro-Memory Daemon** | **[neuro-memory-daemon.netlify.app](https://neuro-memory-daemon.netlify.app)** | [`NullAITech/neuro-memory-daemon`](https://github.com/NullAITech/neuro-memory-daemon) | **Biomorphic STDP Synaptic Cortex** (`127.0.0.1:8094`, `41,690+` engrams, 21 Ring-0 MCP tools, bidirectional **Obsidian Second Brain** sync) |
